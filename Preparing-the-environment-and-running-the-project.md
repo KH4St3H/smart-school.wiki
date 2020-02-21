@@ -39,4 +39,4 @@ Run the command bellow to run the project:
 You can check if the project is running by opening `127.0.0.1:8000` using your browser.
 
 # What to do next?
-You have your project running. Now you can start setting it up by importing school data to the project. Check [this]() up to see how.
+You have your project running. Now you can start setting it up by importing school data to the project. Check [this](https://github.com/mehrfirouzian/smart-school/wiki/Importing-school-data-to-the-project) up to see how.
